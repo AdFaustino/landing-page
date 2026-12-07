@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="AdFaustino">
     <title>Landing Page</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,24 +12,28 @@
 </head>
 <body>
     <header>
-        <p><a class="logo" href="/">Header Logo</a></p>
             <nav>
-                <ul class="links">
-                    <li><a href="#">header link one</a></li>
-                    <li><a href="#">header link two</a></li>
-                    <li><a href="#">header link three</a></li>
-                </ul>
+                <div class="container">
+                    <p><a class="logo" href="/">Header Logo</a></p>
+                    <ul class="links">
+                        <li><a href="#">header link one</a></li>
+                        <li><a href="#">header link two</a></li>
+                        <li><a href="#">header link three</a></li>
+                    </ul>
+                </div>
             </nav>
     </header>
     <main>
         <section class="hero">
-            <div class="hero-text">
-                <h1>This website is awesome</h1>
-                <p>This website has some subtext that goes here under the main title. It's a smaller font and color is lower contrast.</p>
-                <button class="sign-up">Sign up</button>
-            </div>
-            <div class="hero-image">
-                <div class="hero-placeholder">this is a placeholder for an image</div>
+            <div class="container">
+                <div class="hero-text">
+                    <h1>This website is awesome</h1>
+                    <p>This website has some subtext that goes here under the main title. It's a smaller font and color is lower contrast.</p>
+                    <button class="sign-up">Sign up</button>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-placeholder">this is a placeholder for an image</div>
+                </div>
             </div>
         </section>
         <section class="information">
@@ -53,8 +58,10 @@
             </div>
         </section>
         <section class="testimonial">
-            <p class="quote">This is an inspiring quote, or a testimonial from a customer.  Maybe it's just filling up space, or maybe people will actually read it. Who knows?  All I know is that it looks nice.</p>
-            <p class="attribution">-Thor, God of Thunder</p>
+            <div class="container">
+                <p class="quote">This is an inspiring quote, or a testimonial from a customer.  Maybe it's just filling up space, or maybe people will actually read it. Who knows?  All I know is that it looks nice.</p>
+                <p class="attribution">-Thor, God of Thunder</p>
+            </div>
         </section>
         <section class="cta">
             <div class="container">
@@ -67,7 +74,7 @@
         </section>
     </main>
     <footer>
-        Copyright © The Odin Project 2026
+        Copyright © The Odin Project 2026 | Built by AdFaustino
     </footer>
 </body>
 </html>
